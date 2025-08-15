@@ -1,0 +1,17 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+, "../../learningModules.tsx", "../../Dashboard.tsx", "../../Assistant.tsx", "../../Assessment.tsx", "../../CHATSCORE.tsx", "../../incoming.tsx", "../../LearnFinance.tsx", "../../LoanHelperScreen.tsx", "../../PhoneCallSimulation.tsx", "../../OnScreenCall.tsx"  ]
+}
